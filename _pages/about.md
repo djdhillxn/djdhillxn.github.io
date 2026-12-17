@@ -22,19 +22,29 @@ social: false  # includes social icons at the bottom of the page
 <!-- Hi there, from one Machine Learning enthusiast to another! -->
 
 **TL;DR**
-I am Dheeraj, currently pursuing an MS in Computer Science at UW-Madison, where I will be graduating in May 2027. I have 2 years of industry experience as a data scientist at Gartner and HiLabs, a healthcare data interoperability startup. I completed my undergrad in ECE at IIT Roorkee. The resume detailing my experiences is available **[here](/assets/pdf/Curriculum%20Vitae%20Dheeraj%20Dhillon.pdf)**.
+I am Dheeraj, currently pursuing an MS in Computer Science at UW-Madison, where I will be graduating in May 2027. I have 2 years of industry experience as a data scientist at Gartner and at HiLabs, a healthcare data interoperability startup. 
+<!-- I completed my undergrad in ECE at IIT Roorkee.  -->
+The resume detailing my experiences is available **[here](/assets/pdf/Curriculum%20Vitae%20Dheeraj%20Dhillon.pdf)**.
 
-I am looking for opportunities that will challenge me to solve meaningful problems by leveraging methodologies in my domain of study, spanning Machine Learning, Natural Language Processing, and Reinforcement Learning. Some of the applications or use cases that fascinate me the most are locomotion, robotics, language models, and recommendation systems. I am always excited to be part of teams that will require me to punch above my weight. Consequently, naturally, I am even more excited to be part of and contribute to a startup.
+I am looking for opportunities that will challenge me to solve meaningful problems by leveraging methodologies in my domain of study, spanning Machine Learning (ML), Natural Language Processing (NLP), and Reinforcement Learning (RL). 
+If I were to choose just two domains, albeit broad, where my interests lie the highest, they would be
+would be *robotics* and *large language models*.
+
+<!-- Some of the applications or use cases that fascinate me the most are locomotion, robotics, language models, and recommendation systems.  -->
+
+I am always excited to be part of teams that will require me to punch above my weight. Consequently, I am even more excited to join and contribute to a startup.
+
 
 <!-- I am actively seeking internship opportunities for Summer and Fall 2026 to work as an ML researcher, applied scientist, or data scientist. Ping me on email or LinkedIn, I would be happy to connect! -->
 
 <!--fellow enthusiast to another-->
 #### Project work
-My [projects page](/projects) expands on several of the projects I have worked on implementing RL and NLP methods. 
+My [projects page](/projects) provides an overview of a collection of projects I have worked on and learned from while implementing concepts in ML, RL, and NLP.
+
+Most recently, in Fall 2026, I was fascinated by the challenges in the projects I worked on, including developing humanoid capabilities for shot putting using trajectory optimization, distilling methods for training deep search LLM agents in a fine-grained manner, and a theoretical study of online scheduling in LLM inference.
 <!-- These projects range from policy optimization experiments on robotic locomotion and Atari control to post-training RLHF alignment of LLMs and autonomous driving.  -->
 
-#### Research work
-During my undergraduate studies, I worked on a research project focused on real-time elephant detection using thermal imaging to mitigate human-elephant conflict. The work was also published at IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS 2025). I am grateful to have been supervised by [Prof. Vinod Pankajakshan](https://iitr.ac.in/Departments/Electronics%20and%20Communication%20Engineering%20Department/People/Faculty/100564.html) on this work, and more, at the Department of Electronics and Communication Engineering, IIT Roorkee. Read more [here](/projects/infranet).
+
 
 
 <!-- Under supervision of my advising professor in my final year,  -->
@@ -81,6 +91,10 @@ Game Theory, Operating Systems (Fall 2025)
 Bachelor of Technology, Electronics and Communication Engineering
 <!--### <span style="color:red">Contact</span>-->
 
+<!-- #### Research work -->
+During my undergraduate studies, I worked on a research project focused on real-time elephant detection using thermal imaging to mitigate human-elephant conflict. The work was also published at the IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS 2025). I am grateful to have been supervised by [Prof. Vinod Pankajakshan](https://iitr.ac.in/Departments/Electronics%20and%20Communication%20Engineering%20Department/People/Faculty/100564.html), who introduced me to the art of academic research and writing through the work on the [elephant detection project](/projects/infranet) at the Department of ECE at IIT Roorkee.
+
+
 
 <!-- #### Industry experiences -->
 
@@ -116,7 +130,7 @@ The topics range from broad areas of statistical algorithms, reinforcement learn
 , [IEEE Xplore](https://ieeexplore.ieee.org/author/542676216429361)
 
 <!-- I am also social with artistic licenses over here in my [blogs](/blogs). -->
-I am also social with creative licenses over here in my [blogs](/blogs) and the [tweeter](https://x.com/djdhillxn)!
+I am also social, with creative licenses, over here on my [blogs](/blogs) and on [Twitter](https://x.com/djdhillxn)!
 
 <!-- See overview in my [work blogs](/blogs). -->
 
