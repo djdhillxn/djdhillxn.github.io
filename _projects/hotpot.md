@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "HotpotQA: ReAct Multi-Hop Question Answering Agent"
+title: "HotpotQA: Multi-Hop Question Answering with ReAct framework"
 description: "Play a multi-hop QA quiz, then inspect the agent's Wikipedia search trajectory and official HotpotQA scores"
 # -description: "ReAct reasoning + acting agent with LangGraph, vLLM, and comparative single-pass RAG evaluation"
 github: "https://github.com/djdhillxn/hotpot"
@@ -27,7 +27,8 @@ portfolio_summary: |
   <section class="hotpot-hero hotpot-quiz-card" aria-labelledby="hotpot-question-heading">
     <div class="hotpot-hero-copy">
       <p class="hotpot-kicker">Human vs. multi-hop agent</p>
-      <h2>Can you connect the clues before the AI agent does?</h2>
+      <!-- <h2>Can you connect the clues before the AI agent does?</h2> -->
+      <h3> Don't we all like a bit of trivia?!!...</h3>
       <p>
         Test your reasoning on a HotpotQA multi-hop question, compare your answer
         with the gold reference and the ReAct agent, then open the exact search
@@ -164,9 +165,9 @@ I set out to answer a core architectural question: does an adaptive multi-step R
 
 Both systems use the frozen `Qwen/Qwen2.5-7B-Instruct` model served through vLLM, a 5.23-million-document Wikipedia introduction index, and the `BAAI/bge-reranker-base` cross-encoder:
 
-- **Shared retrieval foundation:** Each query retrieves 50 Lucene BM25 candidates and 50 dense candidates from `BAAI/bge-base-en-v1.5` embeddings stored in a FAISS `IVF4096,PQ96x8` index. Reciprocal Rank Fusion combines the two rankings with `k = 60`, after which the top 15 pages are reranked.
-- **Reranked RAG baseline:** The reader receives every non-empty sentence from the top seven page introductions in a single generation step. It has no lookup action, sentence reranking, or persistent memory.
-- **Adaptive ReAct agent:** A LangGraph controller allows up to seven actions. The model can issue `search[query]`, `lookup[keyword]`, or `finish[answer]`; cross-encoded sentence evidence persists in a memory capped at 12 snippets and 6,000 characters.
+- *Shared retrieval foundation:* Each query retrieves 50 Lucene BM25 candidates and 50 dense candidates from `BAAI/bge-base-en-v1.5` embeddings stored in a FAISS `IVF4096,PQ96x8` index. Reciprocal Rank Fusion combines the two rankings with `k = 60`, after which the top 15 pages are reranked.
+- *Reranked RAG baseline:* The reader receives every non-empty sentence from the top seven page introductions in a single generation step. It has no lookup action, sentence reranking, or persistent memory.
+- *Adaptive ReAct agent:* A LangGraph controller allows up to seven actions. The model can issue `search[query]`, `lookup[keyword]`, or `finish[answer]`; cross-encoded sentence evidence persists in a memory capped at 12 snippets and 6,000 characters.
 
 Because ReAct performs iterative evidence acquisition, the experiment compares the deployed systems as a whole rather than treating the control loop as an isolated single-variable ablation.
 
@@ -242,9 +243,12 @@ The evaluation covers all 7,405 public FullWiki validation questions, with zero 
 
 #### Key Performance Takeaways
 
-- **Consistent across question types:** ReAct improved Joint F1 by 10.23 points on 5,918 bridge questions and 10.33 points on 1,487 comparison questions.
-- **Net answer gains:** ReAct rescued 1,295 questions missed by the baseline and regressed on 834 baseline successes, yielding 461 additional exactly correct answers.
-- **Official scoring rules:** Answer EM/F1 use the official normalization and token-overlap rules. Supporting Fact EM/F1 compare exact `(title, sentence_id)` sets. Joint F1 combines answer and evidence precision and recall rather than averaging the two F1 scores.
+<!-- - **Consistent across question types:**  -->
+- ReAct improved Joint F1 by 10.23 points on 5,918 bridge questions and 10.33 points on 1,487 comparison questions.
+<!-- - **Net answer gains:**  -->
+- ReAct rescued 1,295 questions missed by the baseline and regressed on 834 baseline successes, yielding 461 additional exactly correct answers.
+<!-- - **Official scoring rules:**  -->
+- Answer EM/F1 use the official normalization and token-overlap rules. Supporting Fact EM/F1 compare exact `(title, sentence_id)` sets. Joint F1 combines answer and evidence precision and recall rather than averaging the two F1 scores.
 
 ### 3. Diagnostic Insights & Trajectory Dynamics
 
@@ -264,8 +268,10 @@ Observed gold-document recall rose from 77.02% to 80.40%, and gold supporting-fa
   <figcaption>ReAct peaks at two to three hops and degrades on the seven-hop tail, highlighting stalled search loops.</figcaption>
 </figure>
 
-- **The productive range:** Two- and three-action trajectories achieved 50.26 and 41.14 Joint F1, compared with 31.21 and 25.79 for the baseline on those same question subsets.
-- **The seven-hop tail:** This bucket contains 1,055 unresolved questions, where ReAct reached 11.62 Joint F1 versus 19.20 for the matched baseline. Because trajectory length is an outcome rather than a randomized treatment, this is a failure diagnostic—not evidence that additional hops themselves cause the decline. It points toward stall detection, query reformulation, and fallback as the most useful next improvements.
+<!-- - **The productive range:**  -->
+- Two- and three-action trajectories achieved 50.26 and 41.14 Joint F1, compared with 31.21 and 25.79 for the baseline on those same question subsets.
+<!-- - **The seven-hop tail:**  -->
+- The seven-hop bucket contains 1,055 unresolved questions, where ReAct reached 11.62 Joint F1 versus 19.20 for the matched baseline. Because trajectory length is an outcome rather than a randomized treatment, this is a failure diagnostic—not evidence that additional hops themselves cause the decline. It points toward stall detection, query reformulation, and fallback as the most useful next improvements.
 
 ### 4. Engineering Scope & Reproduction
 

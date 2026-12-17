@@ -560,6 +560,38 @@
   padding: 0.5rem;
 }
 
+.hotpot-chatml {
+  background: var(--hotpot-page);
+  border: 1px solid var(--hotpot-border);
+  border-radius: 14px;
+  color: var(--hotpot-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin: 0;
+  max-height: 38rem;
+  overflow: auto;
+  padding: 1.1rem 1.25rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.hotpot-chatml-tag {
+  font-weight: 700;
+}
+
+.hotpot-tag-thought {
+  color: var(--hotpot-teal);
+}
+
+.hotpot-tag-action {
+  color: var(--hotpot-accent);
+}
+
+.hotpot-tag-observation {
+  color: #a78943;
+}
+
 .hotpot-quiz noscript {
   color: var(--hotpot-muted);
   display: block;

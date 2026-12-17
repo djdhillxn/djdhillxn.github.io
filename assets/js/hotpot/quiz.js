@@ -579,42 +579,46 @@
       this.supportingFacts.textContent = formatFacts(example.agent_supporting_facts);
       this.steps.replaceChildren();
 
-      example.steps.forEach((step, index) => {
-        const card = createElement('article', 'hotpot-step');
-        const header = createElement('header', 'hotpot-step-header');
-        const number = createElement('span', 'hotpot-step-number', String(step.n || index + 1).padStart(2, '0'));
-        const heading = createElement('div');
-        heading.append(
-          createElement('small', '', titleCase(step.type || 'model turn')),
-          createElement('strong', '', step.action || 'Unparsed action')
-        );
-        header.append(number, heading);
-        card.appendChild(header);
-
-        if (step.thought) {
-          const block = createElement('div', 'hotpot-step-block hotpot-step-thought');
-          block.append(createElement('span', '', 'Thought'), createElement('p', '', step.thought));
-          card.appendChild(block);
-        }
-        if (step.action) {
-          const block = createElement('div', 'hotpot-step-block hotpot-step-action');
-          block.append(createElement('span', '', 'Action'), createElement('code', '', step.action));
-          card.appendChild(block);
-        }
-        if (step.observation) {
-          const block = createElement('div', 'hotpot-step-block hotpot-step-observation');
-          const label = step.observation_shortened ? 'Observation · shortened for web' : 'Observation';
-          block.append(createElement('span', '', label), createElement('pre', '', step.observation));
-          card.appendChild(block);
-        }
-        this.steps.appendChild(card);
-      });
-
       if (!example.steps.length) {
         this.steps.appendChild(
           createElement('p', 'hotpot-empty-trace', 'No trajectory steps were stored for this example.')
         );
+        return;
       }
+
+      const pre = createElement('pre', 'hotpot-chatml');
+
+      example.steps.forEach((step, index) => {
+        if (index > 0) {
+          pre.appendChild(document.createTextNode('\n\n'));
+        }
+
+        if (step.thought && step.thought.trim()) {
+          const openThought = createElement('span', 'hotpot-chatml-tag hotpot-tag-thought', '<thought>');
+          const closeThought = createElement('span', 'hotpot-chatml-tag hotpot-tag-thought', '</thought>');
+          pre.append(openThought, document.createTextNode(`\n${step.thought.trim()}\n`), closeThought);
+        }
+
+        if (step.action && step.action.trim()) {
+          if (step.thought && step.thought.trim()) {
+            pre.appendChild(document.createTextNode('\n'));
+          }
+          const openAction = createElement('span', 'hotpot-chatml-tag hotpot-tag-action', '<action>');
+          const closeAction = createElement('span', 'hotpot-chatml-tag hotpot-tag-action', '</action>');
+          pre.append(openAction, document.createTextNode(`\n${step.action.trim()}\n`), closeAction);
+        }
+
+        if (step.observation && step.observation.trim()) {
+          if ((step.thought && step.thought.trim()) || (step.action && step.action.trim())) {
+            pre.appendChild(document.createTextNode('\n'));
+          }
+          const openObs = createElement('span', 'hotpot-chatml-tag hotpot-tag-observation', '<observation>');
+          const closeObs = createElement('span', 'hotpot-chatml-tag hotpot-tag-observation', '</observation>');
+          pre.append(openObs, document.createTextNode(`\n${step.observation.trim()}\n`), closeObs);
+        }
+      });
+
+      this.steps.appendChild(pre);
     }
   }
 
