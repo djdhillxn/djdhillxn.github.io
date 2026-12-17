@@ -68,7 +68,7 @@ body[data-theme='dark'] .stanlyric-app {
 }
 
 .stanlyric-hero {
-  padding: 1.4rem;
+  padding: 1.3rem 1.4rem 1.35rem;
   margin-bottom: 1.25rem;
   overflow: hidden;
   position: relative;
@@ -100,8 +100,16 @@ body[data-theme='dark'] .stanlyric-app {
 }
 
 .stanlyric-hero h2 {
-  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-size: clamp(1.35rem, 3.2vw, 2.1rem);
+  line-height: 1.18;
   max-width: none;
+}
+
+.stanlyric-intro-text {
+  color: var(--stan-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin: 0.6rem 0 0;
 }
 
 .stanlyric-lede {

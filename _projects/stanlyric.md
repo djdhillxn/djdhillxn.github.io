@@ -44,15 +44,6 @@ portfolio_summary: |
     Reference: <a href="https://www.reddit.com/r/HipHopImages/comments/248t86/eminems_lyric_sheet_when_he_was_on_the_set_of_8/">r/HipHopImages</a>
   </figcaption>
 </figure>
-<div class="stanlyric-intro">
-  <p>
-    Do you sometimes remember lyrics but don't know which song it came from?
-      Or maybe you do know, but for the fun of it, would like to try this app here,
-      then we should get going!
-      Don't worry, a few lines is all we need, but more is also merrier, 
-      at least in our case here.     
-  </p>
-</div>
 <div
   class="stanlyric-app"
   data-stanlyric-app
@@ -65,6 +56,13 @@ portfolio_summary: |
     <h2>Find the forgotten song from its unforgotten lyrics</h2>
     <!-- <p class="stanlyric-lede">
     </p> -->
+    <p class="stanlyric-intro-text">
+      Do you sometimes remember lyrics but don't know which song it came from?
+        Or maybe you do know, but for the fun of it, would like to try this app here,
+        then we should get going!
+        Don't worry, a few lines is all we need, but more is also merrier, 
+        at least in our case here.     
+    </p>
   </section>
   <section class="stanlyric-panel stanlyric-search-panel">
     <div class="stanlyric-panel-header">

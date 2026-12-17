@@ -79,9 +79,16 @@ At Gartner, I was an Associate Data Scientist in the Client Retention Analytics 
 Masters of Science, Computer Science
 
 Graduate coursework: \
-Non-linear Optimization, Natural Language Processing, Intelligent Robotics, Advanced Algorithms (Ongoing in Fall 2026) \
-Machine Learning, Reinforcement Learning (Spring 2026) \
-Game Theory, Operating Systems (Fall 2025) 
+Fall 2026: \
+Advanced Natural Language Processing (CS769), \
+Intelligent Robotics (CS580), \
+Advanced Algorithms (CS787). \
+Spring 2026: \
+Mathematical Foundations of Machine Learning (CS761), \
+Mathematical Principles of Reinforcement Learning (CS 839). \
+Fall 2025: \
+Game Theory (CS639), \
+Operating Systems (CS537).
 
 <!-- I have written about my passion for these courses in my [blogs](/blogs). -->
 
