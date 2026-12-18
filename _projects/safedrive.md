@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: "SafeDrive: Constrained Safe RL for Autonomous Driving"
 description: "Closed-loop autonomous driving in MetaDrive via SAC-Lagrangian with PID cost adaptation across 1,000 procedural 5-block maps"
