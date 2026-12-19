@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "DICE Dial: Continuous Dexterous In-Hand Die Reorientation"
-description: "Continuous sequential die reorientation with a 20-DoF Shadow Hand in Isaac Lab, with held-out physics robustness analysis"
+title: "Dailing Dice with Dexterous Reorientation"
+description: "Continuous sequential die reorientation with a Shadow Hand in Isaac Lab"
 github: "https://github.com/djdhillxn/dice"
 category: Robotics & RL
 portfolio_order: 1
@@ -16,7 +16,7 @@ portfolio_tags:
 portfolio_image: assets/img/dice/dice_nominal_success_poster.webp
 portfolio_image_alt: "DICE Dial dexterous in-hand manipulation with a Shadow Hand in Isaac Lab"
 portfolio_summary: |
-  DICE Dial trains a 20-DoF Shadow Hand in NVIDIA Isaac Lab to continuously rotate a numbered die to requested faces without resetting between commands. A 126-D actor / 247-D privileged critic PPO policy trained over 327.68M transitions achieved 97.09% issued-command completion and 0.617 s median latency nominally, with essentially unchanged performance under held-out ±20% mass/friction variation. A 1.5×-mass, 0.7×-friction stress test raised episode drops to 45.30%, exposing a long-horizon grasp-retention boundary.
+  We train a 20-DoF Shadow Hand in NVIDIA Isaac Lab to continuously rotate a numbered die to requested faces without resetting between commands. With a 126-dimensional actor input and a 247-dimensional privileged critic input, the PPO policy is trained over 327.68M transitions. We achieve 97.09% issued-command completion and 0.617 s median latency nominally, with essentially unchanged performance under held-out ±20% mass/friction variation. A 1.5×-mass, 0.7×-friction stress test raised episode drops to 45.30%, exposing a long-horizon grasp-retention boundary.
 ---
 
 Dexterous in-hand manipulation is difficult because a high-dimensional hand must coordinate intermittent multi-point contacts while continuously preventing object loss. DICE Dial turns this into a **continuous semantic-control problem**: the policy receives a requested die face, reorients the object until that face is stably upward, and immediately receives another non-identical command **without resetting the hand or die**.
