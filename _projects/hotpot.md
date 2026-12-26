@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "HotpotQA: Multi-Hop Question Answering with ReAct framework"
+title: "Multi-Hop Question Answering with deep search agents using the ReAct framework"
 description: "Play a multi-hop QA quiz, then inspect the agent's Wikipedia search trajectory and official HotpotQA scores"
 # -description: "ReAct reasoning + acting agent with LangGraph, vLLM, and comparative single-pass RAG evaluation"
 github: "https://github.com/djdhillxn/hotpot"

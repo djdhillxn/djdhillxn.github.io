@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Project work
+title: Projects
 permalink: /projects/
 description: #actionable insights and pragmatic programming experiences derived from each
 nav: true
