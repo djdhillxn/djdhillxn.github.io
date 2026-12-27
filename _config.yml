@@ -209,6 +209,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - cv/
+  - career helper/
+  - gcp helper/
 keep_files:
   - CNAME
   - .nojekyll
