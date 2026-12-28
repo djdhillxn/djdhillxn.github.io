@@ -19,16 +19,18 @@
         </a>
       {%- endif -%}
     </div>
-    {%- if project_tags -%}
-      <div class="project-feature-tags" aria-label="{{ project.title }} tags">
-        {%- for tag in project_tags -%}
-          <span class="project-feature-tag">{{ tag }}</span>
-        {%- endfor -%}
-      </div>
-    {%- elsif project.category -%}
-      <div class="project-feature-tags" aria-label="{{ project.title }} tags">
-        <span class="project-feature-tag">{{ project.category }}</span>
-      </div>
+    {%- if include.show_tags == true -%}
+      {%- if project_tags -%}
+        <div class="project-feature-tags" aria-label="{{ project.title }} tags">
+          {%- for tag in project_tags -%}
+            <span class="project-feature-tag">{{ tag }}</span>
+          {%- endfor -%}
+        </div>
+      {%- elsif project.category -%}
+        <div class="project-feature-tags" aria-label="{{ project.title }} tags">
+          <span class="project-feature-tag">{{ project.category }}</span>
+        </div>
+      {%- endif -%}
     {%- endif -%}
   </header>
 
