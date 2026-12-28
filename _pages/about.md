@@ -29,18 +29,15 @@ The resume detailing my experiences is available **[here](/assets/pdf/Curriculum
 I am looking for opportunities that will challenge me to solve meaningful problems by leveraging methodologies in my domain of study, spanning Machine Learning (ML), Natural Language Processing (NLP), and Reinforcement Learning (RL). 
 If I were to choose just two domains, albeit broad, where my interests lie the highest, they would be
 would be *robotics* and *large language models*.
-
 <!-- Some of the applications or use cases that fascinate me the most are locomotion, robotics, language models, and recommendation systems.  -->
-
 I am always excited to be part of teams that will require me to punch above my weight. Consequently, I am even more excited to join and contribute to a startup.
 
 
 <!-- I am actively seeking internship opportunities for Summer and Fall 2026 to work as an ML researcher, applied scientist, or data scientist. Ping me on email or LinkedIn, I would be happy to connect! -->
 
 <!--fellow enthusiast to another-->
-#### Project work
+<!-- #### Project work -->
 My [projects page](/projects) provides an overview of a collection of projects I have worked on and learned from while implementing concepts in ML, RL, and NLP.
-
 Most recently, in Fall 2026, I was fascinated by the challenges in the projects I worked on, including developing humanoid capabilities for shot putting using trajectory optimization, distilling methods for training deep search LLM agents in a fine-grained manner, and a theoretical study of online scheduling in LLM inference.
 <!-- These projects range from policy optimization experiments on robotic locomotion and Atari control to post-training RLHF alignment of LLMs and autonomous driving.  -->
 
@@ -69,8 +66,8 @@ The source code is available at the [infrared](https://github.com/djdhillxn/infr
 
 
 
-#### Industry experience
-At Gartner, I was an Associate Data Scientist in the Client Retention Analytics team from March 2024 to August 2025, and before that, I worked at HiLabs, in Bangalore, as a Data Scientist in the Roster Automation team from July 2023 to March 2024.
+<!-- #### Industry experience -->
+I have gained industry experience while working at Gartner, as an Associate Data Scientist in the Client Retention Analytics team from March 2024 to August 2025, and before that, at HiLabs, in Bangalore, as a Data Scientist in the Roster Automation team from July 2023 to March 2024.
 
 <!-- #### <span style="color:gray">Education</span> -->
 

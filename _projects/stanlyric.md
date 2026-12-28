@@ -1,7 +1,7 @@
 ---
 layout: page
-title: StanLyric
-description: BM25 lyric-fragment search for identifying songs from remembered lines
+title: Stan in the age of machine learning
+description: A fan of Marshall Mathers with expression through scrollytelling
 importance: -4
 category: NLP
 github: "https://github.com/djdhillxn/stanlyric"
@@ -12,12 +12,19 @@ portfolio_tags: [information retrieval, BM25, embeddings, Leiden, NLP]
 portfolio_image: assets/img/8milecover.jpg
 portfolio_image_alt: 8 Mile cover art used for the StanLyric project
 portfolio_summary: |
-  StanLyric is an information-retrieval system for identifying songs from remembered lyric fragments. The public browser app searches a 36,545-song corpus with BM25-Okapi and shows ranked candidates, match terms, confidence, and score-gap diagnostics without publishing full lyric text.
-
-  I also built an embedding explorer over Cohere Embed v4 song representations: 1,024-D embeddings are projected with UMAP, clustered with Leiden community detection, and rendered as an interactive atlas for moving from keyword search into broader lyric-theme structure.
+  We look at the career of Eminem, leveraing data science techinques to do so, 
+  coupled with visual tools to illustrate them.
 ---
 
 <!-- Earlier headline for the project...
+
+description: bm25 lyric-fragment search for identifying songs from remembered lines...
+
+  StanLyric is an information-retrieval system for identifying songs from remembered lyric fragments. The public browser app searches a 36,545-song corpus with BM25-Okapi and shows ranked candidates, match terms, confidence, and score-gap diagnostics without publishing full lyric text.
+
+  I also built an embedding explorer over Cohere Embed v4 song representations: 1,024-D embeddings are projected with UMAP, clustered with Leiden community detection, and rendered as an interactive atlas for moving from keyword search into broader lyric-theme structure.
+
+ %%%%% 
 
 -- [StanLyric](/projects/stanlyric) Built a information retrieval (IR) system to identify songs based on a few sentences of lyrics. The corpus over which the search takes place has 36,545 songs. With BM25-Okapi as the algorithmic backbone, the search engine is live for use. Also live is a three-dimensional interactive graph with nodes as songs on which Lieden community detection is performed to uncover overarching themes over the lyrics of songs using their Cohere Embed v4 embeddings. 
 -->
