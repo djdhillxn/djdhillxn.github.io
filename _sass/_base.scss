@@ -752,13 +752,15 @@ footer.sticky-bottom {
 
     .project-feature-subtitle {
       color: var(--global-text-color-light);
+      font-size: 0.9375rem;
+      line-height: 1.35;
       margin: 0;
     }
 
     .project-feature-github {
       color: #6f42c1;
       display: inline-flex;
-      font-size: 1.05rem;
+      font-size: 0.98rem;
       line-height: 1;
 
       &:hover {
@@ -784,11 +786,17 @@ footer.sticky-bottom {
 
     .project-feature-body {
       color: var(--global-text-color);
+      font-size: 1rem;
+      line-height: 1.45;
 
       &::after {
         clear: both;
         content: "";
         display: block;
+      }
+
+      p {
+        margin-bottom: 0.65rem;
       }
 
       p:last-child {

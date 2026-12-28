@@ -66,20 +66,27 @@ Man, I see in Fight Club the strongest and smartest men who’ve ever lived. I s
   <figcaption style="margin-top: 0.5rem; font-size: 0.9rem; color: #666;">Somewhere near Ozran beach; Dil Chahta Hai; Dec 2022</figcaption>
 </figure>
 
-**Until It Sleeps**\
-When not typing: 007, Sopranos \\
-Dearest Author: Malcolm Gladwell \\
-Favorite Restaurant: Mom's Spaghetti
-Tokyo Drift: Bandoleros
+<!-- #### Until It Sleeps -->
+#### Word-pair associations
+When not typing: 007, Sopranos, Jason Bourne \\
+Dearest Author: Malcolm Gladwell, Fyodor \\
+Favorite Restaurant: Mom's Spaghetti, and the McDonalds on the Regent Street\\
+Tokyo Drift: Bandoleros, Conteo
 
 
-#### Bangalore, and working at a startup in Bangalore
+#### Bangalore, and working at a startup in the garden city
 
-As I was leaving Bangalore, I knew I would get the change to go there after at least 6-7 years, and I would not hide the fact that I couldn't hold myself but shed a few bittersweet teers for it. A big silver lining was there, though, as the next stop was my home, Haryana. I was fortunate to start my career in the industry by working at a startup straight out of graduation, at [HiLabs](https://www.linkedin.com/company/hilabsinc/). I was lucky to learn under the supervision of a manager who gave me the confidence in my abilities to work on a myriad of problem statements. I became an expert in Git version control. The core product I worked on aimed to automate the ingestion of Medicaid/Medicare roster documents into databases in a standardized format, enabling data interoperability. I also had the opportunity to take on research tasks to extract information for these rosters and store it in structured formats, which I worked through using named entity recognition methods and information extraction methods.
+As I was leaving Namma, I knew I would get the change to go there after at least 6-7 years, and I would not hide the fact that I couldn't hold myself but shed a few bittersweet tears for it. A big silver lining was there, though, as the next stop was a city in my home state. I was fortunate to start my career in the industry by working at a startup straight out of graduation, at [HiLabs](https://www.linkedin.com/company/hilabsinc/). 
+The view from the WeWork my office was spectacular, though I could only see the roof of the Chinnaswamy stadium,
+but I guess I shouldn't complain, hah. My office was in the heart of the city alright. And I never had imagined,
+such a lovely area in the city, not many in the country also, would become part of my daily routine, it was 
+nice.
 
+I was lucky to learn under the supervision of a manager who gave me the confidence in my abilities to work on a myriad of problem statements. I became an expert in Git version control. The core product I worked on aimed to automate the ingestion of Medicaid/Medicare roster documents into databases in a standardized format, enabling data interoperability. I also had the opportunity to take on research tasks to extract information for these rosters and store it in structured formats, which I worked through using named entity recognition methods and information extraction methods.
 
-**This portfolio**: A long term project in itself for me, and a dear one.
+#### This portfolio
 
+A long term project in itself for me, and a fun one.
 Working on building this portfolio has brought back memories of childhood and refreshed my knowledge of certain computer languages that I was introduced to in secondary school in my 6th grade. These computer languages were the ones that inspired me to join the world of engineering. These languages are html and css. I would also attribute David Fincher.
 
 <!-- Over the summer of 26, I also got to work on several passion projects included browser-side music retrieval systems, topic modeling over song lyrics, playlist recommendation heuristics, and contextual bandits for movie recommendations. -->
